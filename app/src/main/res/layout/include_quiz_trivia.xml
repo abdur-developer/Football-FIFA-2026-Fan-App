@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical">
+    <!-- Quiz & Trivia Card -->
+    <com.google.android.material.card.MaterialCardView
+        app:cardBackgroundColor="@android:color/white"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="4dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Card Header with improved gradient -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/card_header_gradient"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="16dp">
+
+                <ImageView
+                    app:tint="@android:color/white"
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:src="@drawable/ic_quiz" />
+
+                <TextView
+                    style="@style/card_title"
+                    android:text="Quiz &amp; Trivia" />
+
+            </LinearLayout>
+
+            <!-- Card Body -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <!-- Question 1 -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingBottom="@dimen/_4sdp"
+                    android:text="Which planet has the most moons in our solar system?"
+                    android:textColor="#333333"
+                    android:textSize="@dimen/_14ssp"
+                    android:textStyle="bold" />
+
+                <RadioGroup
+                    android:id="@+id/radioGroup"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="@dimen/_30sdp"
+                    android:paddingRight="@dimen/_30sdp">
+
+
+                    <RadioButton
+                        android:id="@+id/opA"
+                        style="@style/option_radio"
+                        android:text="option_a" />
+
+                    <RadioButton
+                        android:id="@+id/opB"
+                        style="@style/option_radio"
+                        android:text="option_b" />
+
+                    <RadioButton
+                        android:id="@+id/opC"
+                        style="@style/option_radio"
+                        android:text="option_c" />
+
+                    <RadioButton
+                        android:id="@+id/opD"
+                        style="@style/option_radio"
+                        android:text="option_d" />
+                </RadioGroup>
+
+                <!-- Play More Button -->
+                <com.google.android.material.button.MaterialButton
+                    style="@style/main_btn"
+                    android:text="Play More Quizzes"
+                    android:textSize="@dimen/_13ssp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

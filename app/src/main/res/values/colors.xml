@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- FIFA Official Colors -->
+    <color name="fifa_blue">#0066B3</color>
+    <color name="fifa_green">#009F3D</color>
+    <color name="fifa_gold">#D4AF37</color>
+
+    <!-- App Theme Colors -->
+    <color name="primary">@color/fifa_blue</color>
+    <color name="primary_dark">#004E8A</color>
+    <color name="accent">@color/fifa_green</color>
+    <color name="background">#F7F9FC</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="divider">#E0E0E0</color>
+
+    <!-- Module Specific Colors -->
+    <color name="module_live">#E53935</color>
+    <color name="module_prediction">#1E88E5</color>
+    <color name="module_quiz">#FBC02D</color>
+    <color name="module_fanzone">#8E24AA</color>
+    <color name="module_guide">#43A047</color>
+
+    <color name="material_dynamic_primary">#0085CA</color>
+    <color name="material_dynamic_secondary">#EF3E42</color>
+    <color name="material_dynamic_tertiary">#00A651</color>
+    <color name="material_dynamic_neutral95">#F2F2F7</color>
+    <color name="material_dynamic_neutral_variant60">#787880</color>
+
+    <!--  Basic  -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="card_stroke_color">#1A000000</color>
+    <color name="score_text">#1D1D1B</color>
+    <color name="live_match_time">#EF3E42</color>
+    <color name="divider_gray">#1A000000</color>
+    <color name="upcoming_match_time">#0085CA</color>
+    <color name="progress_bg">#E0E0E0</color>
+</resources>

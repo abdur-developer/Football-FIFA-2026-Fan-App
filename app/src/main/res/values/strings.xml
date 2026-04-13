@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">FIFA 2026 Fan App</string>
+    <string name="app_subtitle">Experience the World Cup like never before</string>
+
+
+    <string name="welcome_message">Welcome to the official FIFA 2026 Fan App!</string>
+
+    <!-- Module Titles -->
+    <string name="module_live_scores">Live Scores &amp; Fixtures</string>
+    <string name="module_prediction">Prediction Game</string>
+    <string name="module_quiz">Quiz &amp; Trivia</string>
+    <string name="module_fanzone">Fan Zone</string>
+    <string name="module_guide">Local Guide</string>
+
+    <!-- Module Descriptions -->
+    <string name="module_live_desc">Real-time match scores, lineups and schedules</string>
+    <string name="module_prediction_desc">Predict scores &amp; win points</string>
+    <string name="module_quiz_desc">Test your FIFA knowledge</string>
+    <string name="module_fanzone_desc">Stickers, share and chat</string>
+    <string name="module_guide_desc">Stadiums, travel tips &amp; maps</string>
+</resources>
